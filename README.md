@@ -41,3 +41,21 @@ Tp1 = Tp2 + (φ × e) / λ
 
 ## 7. Conclusion
 Ce programme permet de calculer les températures des deux surfaces de la plaque et de représenter graphiquement le profil de température.
+## 8. Profil de température
+
+Voici le profil de température obtenu par Python :
+
+![Profil de température](profil_temperature.png)
+
+## 9. Résultats numériques
+
+- Puissance : 1200 W
+- Flux thermique : 40000 W/m²
+- Température intérieure Tp1 : 533.33 °C
+- Température extérieure Tp2 : 520 °C
+
+## 10. Conclusion
+
+La température diminue linéairement à travers la plaque.
+Les résultats obtenus sont conformes au modèle théorique
+du transfert thermique par conduction.
